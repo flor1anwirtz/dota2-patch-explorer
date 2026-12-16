@@ -1,5 +1,5 @@
 window.LIVE_DATA = {
-  "asOfUtc": "2026-12-16T04:22:42Z",
+  "asOfUtc": "2026-12-16T19:29:19Z",
   "throughDate": "2026-12-15",
   "patches": [
     {
