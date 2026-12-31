@@ -1,6 +1,6 @@
 window.LIVE_DATA = {
-  "asOfUtc": "2026-12-30T20:33:11Z",
-  "throughDate": "2026-12-29",
+  "asOfUtc": "2026-12-31T17:20:31Z",
+  "throughDate": "2026-12-30",
   "patches": [
     {
       "id": "7.40",
@@ -267,35 +267,35 @@ window.LIVE_DATA = {
     {
       "id": "7.42",
       "firstDay": "2026-11-18",
-      "lastDay": "2026-12-29",
-      "coveredDays": 42,
-      "expectedDays": 42,
-      "latestDay": "2026-12-29",
+      "lastDay": "2026-12-30",
+      "coveredDays": 43,
+      "expectedDays": 43,
+      "latestDay": "2026-12-30",
       "complete": true,
       "cells": [
         {
           "duration": "short",
           "rank": "low",
-          "n": 17351,
-          "wins": 9239
+          "n": 17698,
+          "wins": 9425
         },
         {
           "duration": "20-30",
           "rank": "low",
-          "n": 198434,
-          "wins": 113870
+          "n": 203586,
+          "wins": 116858
         },
         {
           "duration": "30-40",
           "rank": "low",
-          "n": 1111752,
-          "wins": 582548
+          "n": 1138945,
+          "wins": 596925
         },
         {
           "duration": "40+",
           "rank": "low",
-          "n": 1892332,
-          "wins": 931369
+          "n": 1936213,
+          "wins": 952883
         },
         {
           "duration": "unknown",
@@ -306,26 +306,26 @@ window.LIVE_DATA = {
         {
           "duration": "short",
           "rank": "mid",
-          "n": 43039,
-          "wins": 24074
+          "n": 43951,
+          "wins": 24580
         },
         {
           "duration": "20-30",
           "rank": "mid",
-          "n": 826605,
-          "wins": 473165
+          "n": 846626,
+          "wins": 484602
         },
         {
           "duration": "30-40",
           "rank": "mid",
-          "n": 4110380,
-          "wins": 2120268
+          "n": 4204663,
+          "wins": 2169256
         },
         {
           "duration": "40+",
           "rank": "mid",
-          "n": 5650347,
-          "wins": 2748300
+          "n": 5773182,
+          "wins": 2808258
         },
         {
           "duration": "unknown",
@@ -336,26 +336,26 @@ window.LIVE_DATA = {
         {
           "duration": "short",
           "rank": "high",
-          "n": 17823,
-          "wins": 9999
+          "n": 18202,
+          "wins": 10219
         },
         {
           "duration": "20-30",
           "rank": "high",
-          "n": 260898,
-          "wins": 142348
+          "n": 267473,
+          "wins": 145880
         },
         {
           "duration": "30-40",
           "rank": "high",
-          "n": 806036,
-          "wins": 406110
+          "n": 825422,
+          "wins": 415756
         },
         {
           "duration": "40+",
           "rank": "high",
-          "n": 802284,
-          "wins": 389188
+          "n": 820091,
+          "wins": 397902
         },
         {
           "duration": "unknown",
@@ -366,26 +366,26 @@ window.LIVE_DATA = {
         {
           "duration": "short",
           "rank": "unknown",
-          "n": 60406,
-          "wins": 31471
+          "n": 66412,
+          "wins": 34556
         },
         {
           "duration": "20-30",
           "rank": "unknown",
-          "n": 56203,
-          "wins": 29636
+          "n": 57971,
+          "wins": 30488
         },
         {
           "duration": "30-40",
           "rank": "unknown",
-          "n": 197999,
-          "wins": 103512
+          "n": 202952,
+          "wins": 106115
         },
         {
           "duration": "40+",
           "rank": "unknown",
-          "n": 304576,
-          "wins": 150204
+          "n": 311859,
+          "wins": 153801
         },
         {
           "duration": "unknown",
